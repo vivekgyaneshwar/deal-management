@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><title>Credit Officer Portal</title><link rel="stylesheet" href="/styles.css"></head>
+<body><main>
+    <header><div><h1>Credit Officer Portal</h1><p>Review submitted deals and record decisions.</p></div><form method="post" th:action="@{/logout}"><button class="secondary">Sign out</button></form></header>
+    <section class="card"><h2>Deal pipeline</h2><table><thead><tr><th>Deal</th><th>Customer</th><th>Relationship manager</th><th>Amount</th><th>Stage</th><th>Actions</th></tr></thead>
+        <tbody><tr th:each="deal : ${deals}"><td th:text="${deal.title}"></td><td th:text="${deal.customer.name}"></td><td th:text="${deal.relationshipManager}"></td><td th:text="${deal.amount}"></td><td th:text="${deal.stage}"></td>
+            <td><form th:if="${deal.stage.name() == 'SUBMITTED'}" method="post" th:action="@{/portal/credit-officer/deals/{id}/review(id=${deal.id})}"><button>Start review</button></form>
+                <div th:if="${deal.stage.name() == 'UNDER_REVIEW'}" class="actions">
+                    <form method="post" th:action="@{/portal/credit-officer/deals/{id}/decision(id=${deal.id})}"><input type="hidden" name="decision" value="APPROVED"><button>Approve</button></form>
+                    <form method="post" th:action="@{/portal/credit-officer/deals/{id}/decision(id=${deal.id})}"><input type="hidden" name="decision" value="REJECTED"><button class="danger">Reject</button></form>
+                </div></td></tr></tbody></table>
+    </section>
+</main></body></html>

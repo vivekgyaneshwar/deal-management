@@ -1,0 +1,14 @@
+/Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/DealApplication.java
+/Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/config/DataInitializer.java
+/Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/config/SecurityConfiguration.java
+/Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/config/ServiceConfiguration.java
+/Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/persistence/AppUserRepository.java
+/Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/persistence/CustomerRepository.java
+/Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/persistence/CustomerStoreAdapter.java
+/Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/persistence/DealRepository.java
+/Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/persistence/DealStoreAdapter.java
+/Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/web/ApiExceptionHandler.java
+/Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/web/CustomerController.java
+/Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/web/DealController.java
+/Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/web/PortalController.java
+/Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/web/UserManagementController.java

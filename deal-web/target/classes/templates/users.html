@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><title>User Management</title><link rel="stylesheet" href="/styles.css"></head>
+<body><main>
+    <header><div><h1>User Management</h1><p>Create accounts for relationship managers and credit officers.</p></div><form method="post" th:action="@{/logout}"><button class="secondary">Sign out</button></form></header>
+    <section class="card"><h2>Users</h2><table><thead><tr><th>Username</th><th>Role</th><th>Enabled</th></tr></thead>
+        <tbody><tr th:each="user : ${users}"><td th:text="${user.username}"></td><td th:text="${user.role}"></td><td th:text="${user.enabled}"></td></tr></tbody></table>
+        <h3>Add user</h3><form method="post" th:action="@{/admin/users}">
+            <label>Username <input name="username" required></label><label>Password <input name="password" type="password" minlength="8" required></label>
+            <label>Role <select name="role" required><option th:each="role : ${roles}" th:value="${role}" th:text="${role}"></option></select></label>
+            <button type="submit">Create user</button>
+        </form>
+    </section>
+</main></body></html>

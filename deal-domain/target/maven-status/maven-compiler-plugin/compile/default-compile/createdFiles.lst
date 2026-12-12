@@ -1,0 +1,5 @@
+com/example/dealmanagement/domain/DealStage.class
+com/example/dealmanagement/domain/AppUser.class
+com/example/dealmanagement/domain/Customer.class
+com/example/dealmanagement/domain/UserRole.class
+com/example/dealmanagement/domain/Deal.class
