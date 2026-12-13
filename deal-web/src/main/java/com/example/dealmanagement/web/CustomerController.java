@@ -2,6 +2,7 @@ package com.example.dealmanagement.web;
 
 import com.example.dealmanagement.domain.Customer;
 import com.example.dealmanagement.service.CustomerService;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
@@ -15,20 +16,24 @@ import java.util.List;
 @RequestMapping("/api/customers")
 public class CustomerController {
     private final CustomerService customers;
+    private final CircuitBreakerControllerService circuitBreaker;
 
-    public CustomerController(CustomerService customers) {
+    public CustomerController(CustomerService customers, CircuitBreakerControllerService circuitBreaker) {
         this.customers = customers;
+        this.circuitBreaker = circuitBreaker;
     }
 
     @GetMapping
-    public List<Customer> list() {
-        return customers.findAll();
+    public ResponseEntity<?> list() {
+        // return circuitBreaker.executeWithCircuitBreaker(customers::findAll);
+        return null;
     }
 
     @PostMapping
     @PreAuthorize("hasRole('RELATIONSHIP_MANAGER')")
-    public Customer create(@RequestBody CustomerRequest request) {
-        return customers.create(request.name(), request.company(), request.email(), request.phone());
+    public ResponseEntity<?> create(@RequestBody CustomerRequest request) {
+        return circuitBreaker.executeWithCircuitBreaker(
+                () -> customers.create(request.name(), request.company(), request.email(), request.phone()));
     }
 
     public record CustomerRequest(String name, String company, String email, String phone) {}

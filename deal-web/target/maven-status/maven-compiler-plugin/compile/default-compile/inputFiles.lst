@@ -1,4 +1,5 @@
 /Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/DealApplication.java
+/Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/config/CustomerOperationsConfiguration.java
 /Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/config/DataInitializer.java
 /Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/config/SecurityConfiguration.java
 /Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/config/ServiceConfiguration.java
@@ -8,6 +9,7 @@
 /Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/persistence/DealRepository.java
 /Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/persistence/DealStoreAdapter.java
 /Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/web/ApiExceptionHandler.java
+/Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/web/CircuitBreakerControllerService.java
 /Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/web/CustomerController.java
 /Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/web/DealController.java
 /Users/vivekgyaneshwar/projects/deal-management/deal-web/src/main/java/com/example/dealmanagement/web/PortalController.java
